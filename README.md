@@ -9,7 +9,17 @@ Notification delivery service for Event Hub. This service stores notification re
 - MongoDB with Mongoose
 - RabbitMQ via `amqplib`
 - Brevo email API
+- 
+### Environment configuration
 
+Copy `.env.example` to `.env.local` when setting up
+a new local environment.
+
+Configure MongoDB, RabbitMQ and Brevo using your
+own credentials.
+
+Never commit populated environment files.
+Previously exposed credentials must be rotated.
 ## Functional Requirements
 
 - Consume auth notification messages from RabbitMQ

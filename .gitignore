@@ -7,10 +7,9 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment variables
-# .env
-# .env.local
-.env.prod
-# .env.*.local
+.env
+.env.*
+!.env.example
 
 # IDE
 .vscode/
